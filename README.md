@@ -11,12 +11,14 @@ Currently serving as **IT Director** at a manufacturing firm, overseeing IT Oper
 - AI agent governance and reliability
 - LLM applications, RAG, and agent frameworks
 
+### Tools & Technologies
+Python · LangChain · RAG · MCP · Agent frameworks · LLM APIs · AI security / governance tooling
+
+### Private Research Work
+I maintain a private, customized version of the Microsoft Agent Governance Toolkit used for research on secure, massively scaled agent fleet interactions.
+
 ### Looking to Collaborate
-Open to connecting with researchers and practitioners working on securing multi-agent systems and/or related topics.
+Open to connecting with researchers and practitioners working on multi-agent systems, AI security, or related topics.
 
 ### Background
 Originally from Panama.
-
----
-
-[LinkedIn](https://www.linkedin.com/in/ernestoarielsalas)
