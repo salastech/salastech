@@ -12,7 +12,7 @@ Currently serving as **IT Director** at a manufacturing firm, overseeing IT Oper
 - LLM applications, RAG, and agent frameworks
 
 ### Tools & Technologies
-Python · LangChain · RAG · MCP · Agent frameworks · LLM APIs · AI security / governance tooling
+Python · Pydantic AI · CrewAI· LangChain · RAG · MCP · Agent frameworks · LLM APIs · AI security / governance tooling
 
 ### Private Research Work
 I maintain a private, customized version of the Microsoft Agent Governance Toolkit used for research on secure, massively scaled agent fleet interactions.
